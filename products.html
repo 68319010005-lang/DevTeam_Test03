@@ -2,24 +2,158 @@
 <html lang="th">
 <head>
     <meta charset="UTF-8">
-    <title>สินค้าทั้งหมด - ร้านขายอุปกรณ์ไอทีอย่างง่าย</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สินค้าทั้งหมด - IT Simple Shop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f7ff;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1683df, #65c5ff);
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffe082;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            overflow-x: auto;
+        }
+
+        main h2 {
+            text-align: center;
+            color: #1676c5;
+            margin-bottom: 25px;
+            font-size: 26px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th {
+            background-color: #238bd9;
+            color: white;
+            padding: 15px;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tbody tr:hover {
+            background-color: #eaf6ff;
+        }
+
+        img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        strong {
+            color: #1676c5;
+            font-size: 16px;
+        }
+
+        a.order {
+            display: inline-block;
+            background-color: #1683df;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        a.order:hover {
+            background-color: #075a9e;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #1769aa;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+                font-size: 14px;
+            }
+
+            main {
+                margin: 20px 10px;
+                padding: 12px;
+            }
+
+            table {
+                min-width: 750px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <header>
-        <h1>ร้าน IT Simple Shop</h1>
+        <h1>🖥️ ร้าน IT Simple Shop</h1>
+
         <nav>
             <a href="index.html">หน้าแรก</a> |
             <a href="products.html">สินค้าทั้งหมด</a> |
             <a href="register.html">สมัครสมาชิก</a> |
             <a href="contact.html">ติดต่อเรา</a>
         </nav>
-        <hr>
     </header>
 
     <main>
-        <h2>รายการสินค้าทั้งหมด</h2>
-        
+        <h2>🛒 รายการสินค้าทั้งหมด</h2>
+
         <table border="1" cellpadding="10" cellspacing="0">
             <thead>
                 <tr>
@@ -30,44 +164,65 @@
                     <th>การดำเนินการ</th>
                 </tr>
             </thead>
+
             <tbody>
                 <tr>
                     <td>P001</td>
-                    <td><img src="https://via.placeholder.com/100" alt="รูปเมาส์ไร้สาย"></td>
+                    <td>
+                        <img src="https://placehold.co/100x100/eaf6ff/1683df?text=Mouse"
+                        alt="รูปเมาส์ไร้สาย">
+                    </td>
                     <td>
                         <strong>เมาส์ไร้สาย (Wireless Mouse)</strong><br>
-                        เชื่อมต่อผ่าน USB 2.4GHz ปรับความเร็วได้ 3 ระดับ
+                        เชื่อมต่อผ่าน USB 2.4GHz<br>
+                        ปรับความเร็วได้ 3 ระดับ
                     </td>
                     <td>350</td>
-                    <td><a href="order.html">สั่งซื้อสินค้านี้</a></td>
+                    <td>
+                        <a class="order" href="order.html">สั่งซื้อสินค้า</a>
+                    </td>
                 </tr>
+
                 <tr>
                     <td>P002</td>
-                    <td><img src="https://via.placeholder.com/100" alt="รูปคีย์บอร์ด"></td>
+                    <td>
+                        <img src="https://placehold.co/100x100/eaf6ff/1683df?text=Keyboard"
+                        alt="รูปคีย์บอร์ด">
+                    </td>
                     <td>
                         <strong>คีย์บอร์ดมีสาย (Mechanical Keyboard)</strong><br>
-                        ปุ่มกด Blue Switch มีไฟ LED สีขาว
+                        ปุ่มกด Blue Switch<br>
+                        มีไฟ LED สีขาว
                     </td>
                     <td>1,200</td>
-                    <td><a href="order.html">สั่งซื้อสินค้านี้</a></td>
+                    <td>
+                        <a class="order" href="order.html">สั่งซื้อสินค้า</a>
+                    </td>
                 </tr>
+
                 <tr>
                     <td>P003</td>
-                    <td><img src="https://via.placeholder.com/100" alt="รูปหูฟัง"></td>
+                    <td>
+                        <img src="https://placehold.co/100x100/eaf6ff/1683df?text=Headset"
+                        alt="รูปหูฟัง">
+                    </td>
                     <td>
                         <strong>หูฟังครอบหู (Headset)</strong><br>
-                        มีไมโครโฟนในตัว สายยาว 2 เมตร
+                        มีไมโครโฟนในตัว<br>
+                        สายยาว 2 เมตร
                     </td>
                     <td>590</td>
-                    <td><a href="order.html">สั่งซื้อสินค้านี้</a></td>
+                    <td>
+                        <a class="order" href="order.html">สั่งซื้อสินค้า</a>
+                    </td>
                 </tr>
             </tbody>
         </table>
     </main>
 
     <footer>
-        <hr>
-        <p>&copy; 2026 ร้าน IT Simple Shop - ตัวอย่างการเรียนรู้ HTML</p>
+        <p>© 2026 ร้าน IT Simple Shop</p>
+        <p>เว็บไซต์ตัวอย่างสำหรับการเรียนรู้ HTML และ CSS</p>
     </footer>
 
 </body>
