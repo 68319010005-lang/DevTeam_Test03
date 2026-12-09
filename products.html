@@ -3,15 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <title>สินค้าทั้งหมด - ร้านขายอุปกรณ์ไอทีอย่างง่าย</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background-color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            color: #007bff;
+            margin: 0;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #ff7979;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            gap: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #007bff;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            overflow-x: auto;
+        }
+
+        h2 {
+            color: #007bff;
+            margin-bottom: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+            padding: 15px;
+        }
+
+        td {
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f4f8ff;
+        }
+
+        tbody tr:hover {
+            background-color: #e3f0ff;
+        }
+
+        img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        td a {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        td a:hover {
+            background-color: #0056b3;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            main {
+                margin: 15px;
+                padding: 15px;
+            }
+
+            table {
+                min-width: 750px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <header>
         <h1>ร้าน IT Simple Shop</h1>
+        <p>แหล่งรวมอุปกรณ์ไอทีราคาประหยัด สำหรับการเรียนรู้</p>
+
         <nav>
-            <a href="index.html">หน้าแรก</a> |
-            <a href="products.html">สินค้าทั้งหมด</a> |
-            <a href="register.html">สมัครสมาชิก</a> |
+            <a href="index.html">หน้าแรก</a>
+            <a href="products.html">สินค้าทั้งหมด</a>
+            <a href="register.html">สมัครสมาชิก</a>
             <a href="contact.html">ติดต่อเรา</a>
         </nav>
         <hr>
@@ -19,8 +151,8 @@
 
     <main>
         <h2>รายการสินค้าทั้งหมด</h2>
-        
-        <table border="1" cellpadding="10" cellspacing="0">
+
+        <table>
             <thead>
                 <tr>
                     <th>รหัสสินค้า</th>
@@ -30,6 +162,7 @@
                     <th>การดำเนินการ</th>
                 </tr>
             </thead>
+
             <tbody>
                 <tr>
                     <td>P001</td>
@@ -41,6 +174,7 @@
                     <td>350</td>
                     <td><a href="order.html">สั่งซื้อสินค้านี้</a></td>
                 </tr>
+
                 <tr>
                     <td>P002</td>
                     <td><img src="https://via.placeholder.com/100" alt="รูปคีย์บอร์ด"></td>
@@ -51,6 +185,7 @@
                     <td>1,200</td>
                     <td><a href="order.html">สั่งซื้อสินค้านี้</a></td>
                 </tr>
+
                 <tr>
                     <td>P003</td>
                     <td><img src="https://via.placeholder.com/100" alt="รูปหูฟัง"></td>
@@ -72,3 +207,4 @@
 
 </body>
 </html>
+```
