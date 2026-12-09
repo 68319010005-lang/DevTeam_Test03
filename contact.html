@@ -2,7 +2,205 @@
 <html lang="th">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ติดต่อเรา - ร้านขายอุปกรณ์ไอทีอย่างง่าย</title>
+    <!-- นำเข้าฟอนต์ภาษาไทยสวยๆ จาก Google Fonts (Prompt) -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ตั้งค่าพื้นฐานของหน้าเว็บ */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f4f7f9;
+            color: #333333;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* ส่วนหัวเว็บไซต์ (Header) */
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            color: #ffffff;
+            padding: 1.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* เมนูนำทาง (Navbar) */
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            color: transparent; /* ซ่อนเครื่องหมาย | เดิม */
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover, nav a[href="contact.html"] {
+            background-color: #3b82f6;
+            color: #ffffff;
+        }
+
+        /* ซ่อนเส้น <hr> เดิมเพราะใช้ขอบและเงาแทนแล้ว */
+        hr {
+            display: none;
+        }
+
+        /* ส่วนเนื้อหาหลัก (Main Card) */
+        main {
+            max-width: 750px;
+            width: 90%;
+            margin: 2.5rem auto;
+            background: #ffffff;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+            flex: 1;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            font-size: 1.6rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        h3 {
+            color: #0f172a;
+            font-size: 1.2rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        /* กล่องข้อมูลที่อยู่ (Address) */
+        address {
+            font-style: normal;
+            background-color: #f8fafc;
+            border-left: 4px solid #3b82f6;
+            padding: 1.2rem 1.5rem;
+            border-radius: 0 8px 8px 0;
+            line-height: 1.8;
+        }
+
+        address strong {
+            color: #1e293b;
+        }
+
+        address a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        address a:hover {
+            text-decoration: underline;
+        }
+
+        /* รายการเวลาทำการ (List) */
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #475569;
+        }
+
+        ul li::before {
+            content: "•";
+            color: #3b82f6;
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        /* กล่องคำถามที่พบบ่อย (FAQ Accordion) */
+        details {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 1rem 1.2rem;
+            transition: all 0.2s ease;
+        }
+
+        details:hover {
+            border-color: #93c5fd;
+        }
+
+        details[open] {
+            background-color: #eff6ff;
+            border-color: #3b82f6;
+        }
+
+        summary {
+            font-weight: 500;
+            color: #1e293b;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* เพิ่มเครื่องหมาย + / - ด้านขวาของ FAQ */
+        summary::after {
+            content: "+";
+            font-size: 1.3rem;
+            color: #3b82f6;
+            font-weight: bold;
+        }
+
+        details[open] summary::after {
+            content: "−";
+        }
+
+        details p {
+            margin-top: 0.8rem;
+            padding-top: 0.8rem;
+            border-top: 1px solid #dbeafe;
+            color: #475569;
+            font-size: 0.95rem;
+        }
+
+        /* ส่วนท้ายเว็บไซต์ (Footer) */
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 1.2rem;
+            font-size: 0.9rem;
+            margin-top: auto;
+        }
+    </style>
 </head>
 <body>
 
